@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Department API</title>
+  <style>
+    :root {
+      --bg: #f6f8fb;
+      --panel: #ffffff;
+      --text: #1b2a41;
+      --muted: #4e5d78;
+      --accent: #0f766e;
+      --accent-2: #164e63;
+      --border: #d8e0ec;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 20%, #e5fff5 0%, transparent 30%),
+        radial-gradient(circle at 80% 10%, #e6f5ff 0%, transparent 35%),
+        var(--bg);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+
+    .card {
+      width: min(720px, 100%);
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      box-shadow: 0 12px 30px rgba(22, 78, 99, 0.12);
+      padding: 28px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.5rem, 2.5vw, 2rem);
+    }
+
+    p {
+      margin: 0 0 20px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    ul {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    a {
+      display: block;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--accent-2);
+      background: #f8fbff;
+      transition: transform 120ms ease, box-shadow 120ms ease, border-color 120ms ease;
+    }
+
+    a:hover {
+      transform: translateY(-1px);
+      border-color: #9ec5da;
+      box-shadow: 0 8px 18px rgba(15, 118, 110, 0.14);
+    }
+
+    .tag {
+      display: inline-block;
+      margin-top: 16px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: #e7f8f6;
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Department API is running</h1>
+    <p>Use the links below to test endpoints from your browser.</p>
+
+    <ul>
+      <li><a href="/api/hello">GET /api/hello</a></li>
+      <li><a href="/api/departments">GET /api/departments</a></li>
+      <li><a href="/actuator/health">GET /actuator/health</a></li>
+      <li><a href="/api">GET /api (service info)</a></li>
+    </ul>
+
+    <span class="tag">Spring Boot + MySQL</span>
+  </main>
+</body>
+</html>
